@@ -1,8 +1,12 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Valinir | Robots that finish the job</title>
 <meta name="description" content="Valinir builds the intelligence that makes humanoid robots dependable enough for real work: more time back for people, steadier operations for businesses.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500&family=Inter:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('ld');setTimeout(function(){document.documentElement.classList.remove('ld')},9000)</script>
 <style>
@@ -16,24 +20,31 @@ a{color:inherit;text-decoration:none}
 .nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:calc(16px + env(safe-area-inset-top,0px)) 5vw 16px;background:var(--nav);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
 .nav.s{border-color:var(--line)}
 .logo{font-weight:500;font-size:20px;letter-spacing:.03em}
-.nav nav{display:flex;gap:36px;font-size:15px;color:var(--mut)}.nav nav a:hover{color:var(--ink)}
+.nav nav{display:flex;gap:36px;font-size:15px;color:var(--mut)}
+.nav nav a:hover{color:var(--ink)}
 .btn{display:inline-block;padding:14px 26px;border-radius:99px;background:var(--ink);color:var(--bg);font-weight:500;font-size:15px;transition:transform .3s var(--e)}
-.btn:hover{transform:translateY(-2px)}.btn.sm{padding:10px 20px;font-size:14px}.btn.b{background:#4a5cff;color:#fff}
+.btn:hover{transform:translateY(-2px)}
+.btn.sm{padding:10px 20px;font-size:14px}
+.btn.b{background:#4a5cff;color:#fff}
 .ln{border-bottom:1px solid currentColor;padding-bottom:2px;font-size:15px}
 .hero{min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:end;gap:2vw;padding:110px 5vw 6vh}
 .hero h1{font-weight:200;font-size:clamp(3.2rem,7.4vw,7.2rem);line-height:.94;letter-spacing:-.05em;margin:0 0 28px}
-.l{display:block;overflow:hidden;padding-bottom:.1em}.l span{display:block;transform:translateY(106%);animation:up 1.4s var(--e) .2s forwards}
+.l{display:block;overflow:hidden;padding-bottom:.1em}
+.l span{display:block;transform:translateY(106%);animation:up 1.4s var(--e) .2s forwards}
 .sub{max-width:29em;font-size:clamp(1.05rem,1.5vw,1.3rem);color:var(--mut);margin:0 0 38px}
 .cta{display:flex;gap:30px;align-items:center;flex-wrap:wrap}
 .fig{width:100%;height:auto;max-height:84svh;align-self:center;color:var(--ink)}
 .d{fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:dr 1.7s var(--e) forwards;animation-delay:calc(.3s + var(--i,0)*.06s)}
-.d.k{stroke:var(--blue);stroke-width:1}.d.x{stroke:var(--blue);stroke-dasharray:3 3;animation:none;stroke-dashoffset:0}
+.d.k{stroke:var(--blue);stroke-width:1}
+.d.x{stroke:var(--blue);stroke-dasharray:3 3;animation:none;stroke-dashoffset:0}
 .d.r{stroke:var(--line)}
 .lab{font:400 13px Manrope,sans-serif;fill:currentColor;opacity:0;animation:fi .9s ease forwards;animation-delay:calc(1.8s + var(--i,0)*.18s)}
 .lab.m{fill:var(--blue)}
 .n circle{fill:var(--blue);opacity:0;animation:fi .5s forwards}
 .scan{fill:var(--blue);opacity:0;animation:sc 2.8s ease-in-out 1.1s 1}
-@keyframes up{to{transform:none}}@keyframes dr{to{stroke-dashoffset:0}}@keyframes fi{to{opacity:1}}
+@keyframes up{to{transform:none}}
+@keyframes dr{to{stroke-dashoffset:0}}
+@keyframes fi{to{opacity:1}}
 @keyframes sc{0%{opacity:0;transform:translateY(20px)}15%,85%{opacity:.5}100%{opacity:0;transform:translateY(600px)}}
 .sec{padding:clamp(80px,12vw,160px) 5vw;border-top:1px solid var(--line)}
 h2{font-weight:200;font-size:clamp(2.2rem,5vw,4.4rem);line-height:1.02;letter-spacing:-.045em;margin:0;max-width:15em}
@@ -46,11 +57,15 @@ h3{font-weight:300;letter-spacing:-.03em;line-height:1.1;margin:0}
 .spec{margin-top:64px}
 .r{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;padding:26px 0;border-top:1px solid var(--line);transition:padding .4s var(--e)}
 .r:last-child{border-bottom:1px solid var(--line)}
-.r h3{font-size:clamp(1.3rem,2.3vw,2rem);transition:color .3s}.r p{margin:0;color:var(--mut);align-self:center}
-.r:hover{padding-left:18px}.r:hover h3{color:var(--blue)}
+.r h3{font-size:clamp(1.3rem,2.3vw,2rem);transition:color .3s}
+.r p{margin:0;color:var(--mut);align-self:center}
+.r:hover{padding-left:18px}
+.r:hover h3{color:var(--blue)}
 .two{display:grid;grid-template-columns:1.15fr .85fr;gap:6vw;align-items:start}
 .two>div>p{color:var(--mut);max-width:30em;margin:26px 0 34px}
-.own{list-style:none;margin:0;padding:0}.own li{padding:15px 0;border-top:1px solid var(--line);font-size:1.15rem}.own li:last-child{border-bottom:1px solid var(--line)}
+.own{list-style:none;margin:0;padding:0}
+.own li{padding:15px 0;border-top:1px solid var(--line);font-size:1.15rem}
+.own li:last-child{border-bottom:1px solid var(--line)}
 .own b{display:block;font-weight:400;font-size:15px;color:var(--mut);margin-bottom:14px}
 .pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:8px 18px;font-size:15px}
 .sim{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:30px;min-height:390px}
@@ -58,16 +73,19 @@ h3{font-weight:300;letter-spacing:-.03em;line-height:1.1;margin:0}
 .sim ul{list-style:none;margin:0;padding:0;min-height:250px}
 .sim li{display:flex;gap:14px;align-items:center;padding:13px 0;border-top:1px solid var(--line);animation:in .5s var(--e)}
 .sim li::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--ink)}
-.sim li.w{color:var(--blue)}.sim li.w::before{background:var(--blue);box-shadow:0 0 0 5px color-mix(in srgb,var(--blue) 22%,transparent)}
+.sim li.w{color:var(--blue)}
+.sim li.w::before{background:var(--blue);box-shadow:0 0 0 5px color-mix(in srgb,var(--blue) 22%,transparent)}
 @keyframes in{from{opacity:0;transform:translateY(10px)}}
 .acts{display:flex;gap:12px;flex-wrap:wrap}
 .sim button{font:500 14px Manrope,sans-serif;padding:11px 20px;border-radius:99px;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
 .sim button.f{background:var(--ink);color:var(--bg)}
 .ap{display:grid;grid-template-columns:1fr 1fr;gap:6vw;margin-top:80px}
-.ap div{border-top:1px solid var(--ink);padding-top:22px}.ap small{display:block;color:var(--mut);font-size:15px;margin-bottom:56px}
+.ap div{border-top:1px solid var(--ink);padding-top:22px}
+.ap small{display:block;color:var(--mut);font-size:15px;margin-bottom:56px}
 .ap h3{font-size:clamp(1.6rem,2.8vw,2.5rem);margin-bottom:16px;max-width:12em}
 .end{background:var(--ink);color:var(--bg);padding:clamp(90px,14vw,190px) 5vw}
-.end h2{max-width:11em}.end p{opacity:.7;margin:28px 0 40px;max-width:28em}
+.end h2{max-width:11em}
+.end p{opacity:.7;margin:28px 0 40px;max-width:28em}
 .ft{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:26px 5vw;font-size:14px;color:var(--mut)}
 @media(max-width:900px){.nav nav{display:none}.hero{grid-template-columns:1fr;padding-top:96px}.fig{order:-1;max-height:56svh}.lab{display:none}.three,.two,.ap,.r{grid-template-columns:1fr}.three small,.ap small{margin-bottom:28px}.r{gap:8px}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important}}
@@ -77,250 +95,1079 @@ h3{font-weight:300;letter-spacing:-.03em;line-height:1.1;margin:0}
 .hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,var(--bg) 4%,transparent 52%),linear-gradient(0deg,var(--bg),transparent 26%)}
 .hc{position:relative;z-index:2}
 .tag{position:absolute;left:0;top:0;z-index:2;font-size:13px;padding-left:34px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity 1.2s ease 2.6s}
-.tag.on{opacity:1}.tag::before{content:"";position:absolute;left:0;top:50%;width:26px;height:1px;background:var(--blue)}
+.tag.on{opacity:1}
+.tag::before{content:"";position:absolute;left:0;top:50%;width:26px;height:1px;background:var(--blue)}
 .hud{position:absolute;right:5vw;bottom:7vh;z-index:2;width:250px;font-size:14px;color:var(--mut)}
 .hud b{display:block;color:var(--ink);font-weight:400;font-size:17px;margin:4px 0 14px}
-.hud i{display:block;height:1px;background:var(--line)}.hud u{display:block;height:1px;background:var(--blue);width:0}
+.hud i{display:block;height:1px;background:var(--line)}
+.hud u{display:block;height:1px;background:var(--blue);width:0}
 @media(max-width:900px){.hero::after{background:linear-gradient(0deg,var(--bg) 6%,transparent 52%)}.tag,.hud{display:none}}
 
 .hero h1{font-size:clamp(3rem,6.6vw,6.6rem)}
 .lead{max-width:34em;font-size:clamp(1.1rem,1.6vw,1.35rem);color:var(--mut);margin:34px 0 0}
-.sp{border-top:1px solid var(--ink)}.sp div{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--line);font-size:1.1rem}.sp span{color:var(--mut)}
+.sp{border-top:1px solid var(--ink)}
+.sp div{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--line);font-size:1.1rem}
+.sp span{color:var(--mut)}
 .own em{display:block;font-style:normal;color:var(--mut);font-size:15px;margin-top:2px}
 .note{margin:48px 0 0;color:var(--mut);font-size:15px;max-width:34em}
-.r h3 span{display:block;font-size:14px;font-weight:300;letter-spacing:0;color:var(--mut);margin-top:6px}.sp div{text-align:right}.sp span{text-align:left}
-[hidden]{display:none!important}.top{padding-top:calc(150px + env(safe-area-inset-top,0px));border-top:0}.nav nav a.act{color:var(--ink)}
-.fm{display:grid;gap:18px}.fm label{display:grid;gap:6px;font-size:14px;color:var(--mut)}
+.r h3 span{display:block;font-size:14px;font-weight:300;letter-spacing:0;color:var(--mut);margin-top:6px}
+.sp div{text-align:right}
+.sp span{text-align:left}
+[hidden]{display:none!important}
+.top{padding-top:calc(150px + env(safe-area-inset-top,0px));border-top:0}
+.nav nav a.act{color:var(--ink)}
+.fm{display:grid;gap:18px}
+.fm label{display:grid;gap:6px;font-size:14px;color:var(--mut)}
 .fm input,.fm select,.fm textarea{font:300 17px Manrope,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
-.fm textarea{min-height:130px;resize:vertical}.ft a:hover{color:var(--ink)}
-.three>div,.ap>div{border-top:0;position:relative}.three .dp{border:0;padding:0}
+.fm textarea{min-height:130px;resize:vertical}
+.ft a:hover{color:var(--ink)}
+.three>div,.ap>div{border-top:0;position:relative}
+.three .dp{border:0;padding:0}
 .three>div::before,.ap>div::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform 1.3s var(--e) .1s}
-.three>div:nth-child(2)::before,.ap>div:nth-child(2)::before{transition-delay:.3s}.three>div:nth-child(3)::before{transition-delay:.5s}
+.three>div:nth-child(2)::before,.ap>div:nth-child(2)::before{transition-delay:.3s}
+.three>div:nth-child(3)::before{transition-delay:.5s}
 .three.in>div::before,.ap.in>div::before{transform:none}
 .vz small{margin-bottom:18px}
 .mv{display:block;width:100%;max-width:230px;height:84px;margin:0 0 26px;overflow:visible}
 .mv *{fill:none;stroke:var(--ink);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
-.mv .a{stroke:var(--blue);stroke-width:1.8}.mv .f{fill:var(--blue);stroke:none}.mv .bb{fill:var(--ink);stroke:none}
-.dm{stroke:var(--blue)!important;stroke-dasharray:1;animation:dm 3.2s linear infinite}@keyframes dm{0%{stroke-dashoffset:1}70%,100%{stroke-dashoffset:0}}
-.bb{transform-box:fill-box;transform-origin:bottom;animation:bb 3.6s var(--e) infinite;animation-delay:calc(var(--i)*.16s)}@keyframes bb{0%{transform:scaleY(.1)}55%,100%{transform:scaleY(1)}}
-.ck{stroke-dasharray:1;stroke-dashoffset:1;animation:ck 4.5s ease infinite;animation-delay:calc(var(--i)*.7s)}@keyframes ck{0%{stroke-dashoffset:1}12%,88%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
-.viz{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px}.viz svg{width:100%;height:auto;display:block}.viz small{display:block;margin-top:10px;color:var(--mut);font-size:13px}
-.tx{font:300 12px Manrope,sans-serif;fill:var(--mut);stroke:none}.ax{fill:none;stroke:var(--line);stroke-width:1}
+.mv .a{stroke:var(--blue);stroke-width:1.8}
+.mv .f{fill:var(--blue);stroke:none}
+.mv .bb{fill:var(--ink);stroke:none}
+.dm{stroke:var(--blue)!important;stroke-dasharray:1;animation:dm 3.2s linear infinite}
+@keyframes dm{0%{stroke-dashoffset:1}70%,100%{stroke-dashoffset:0}}
+.bb{transform-box:fill-box;transform-origin:bottom;animation:bb 3.6s var(--e) infinite;animation-delay:calc(var(--i)*.16s)}
+@keyframes bb{0%{transform:scaleY(.1)}55%,100%{transform:scaleY(1)}}
+.ck{stroke-dasharray:1;stroke-dashoffset:1;animation:ck 4.5s ease infinite;animation-delay:calc(var(--i)*.7s)}
+@keyframes ck{0%{stroke-dashoffset:1}12%,88%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
+.viz{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px}
+.viz svg{width:100%;height:auto;display:block}
+.viz small{display:block;margin-top:10px;color:var(--mut);font-size:13px}
+.tx{font:300 12px Manrope,sans-serif;fill:var(--mut);stroke:none}
+.ax{fill:none;stroke:var(--line);stroke-width:1}
 .cv,.gp{fill:none;stroke:var(--blue);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
-.cv{transition:stroke-dashoffset 2.8s var(--e)}.in .cv{stroke-dashoffset:0}
-#dots circle{fill:var(--ink);opacity:0;transition:opacity .6s}.in #dots circle{opacity:.5}
-.rg{display:block;width:120px;height:120px;margin:0 0 20px}.rb,.ra{fill:none;stroke:var(--line);stroke-width:8}
-.ra{stroke:var(--blue);stroke-linecap:round;stroke-dasharray:25.1 301.6;stroke-dashoffset:25.1;transform:rotate(-90deg);transform-origin:60px 60px;transition:stroke-dashoffset 1.8s var(--e)}.in .ra{stroke-dashoffset:0}
+.cv{transition:stroke-dashoffset 2.8s var(--e)}
+.in .cv{stroke-dashoffset:0}
+#dots circle{fill:var(--ink);opacity:0;transition:opacity .6s}
+.in #dots circle{opacity:.5}
+.rg{display:block;width:120px;height:120px;margin:0 0 20px}
+.rb,.ra{fill:none;stroke:var(--line);stroke-width:8}
+.ra{stroke:var(--blue);stroke-linecap:round;stroke-dasharray:25.1 301.6;stroke-dashoffset:25.1;transform:rotate(-90deg);transform-origin:60px 60px;transition:stroke-dashoffset 1.8s var(--e)}
+.in .ra{stroke-dashoffset:0}
 .rn{font:200 24px Manrope,sans-serif;fill:var(--ink)}
-.dp{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;max-width:230px;margin-bottom:26px}.dp i{aspect-ratio:1;border-radius:50%;background:var(--ink);opacity:.8;transition:all .7s var(--e)}.dp i.x{background:var(--blue);transform:scale(.35);opacity:.4}
-#gf{display:block;width:100%;margin-top:18px}.gp.go{animation:gpd 4.8s linear forwards}.gp.fin{stroke-dashoffset:0}@keyframes gpd{to{stroke-dashoffset:0}}
-.ct{display:grid;grid-template-columns:.9fr 1.1fr;gap:6vw;align-items:start}.cl{position:sticky;top:130px}
-.nx{list-style:none;padding:0;margin:48px 0 0;counter-reset:n}.nx li{position:relative;padding:0 0 30px 46px;counter-increment:n}
+.dp{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;max-width:230px;margin-bottom:26px}
+.dp i{aspect-ratio:1;border-radius:50%;background:var(--ink);opacity:.8;transition:all .7s var(--e)}
+.dp i.x{background:var(--blue);transform:scale(.35);opacity:.4}
+#gf{display:block;width:100%;margin-top:18px}
+.gp.go{animation:gpd 4.8s linear forwards}
+.gp.fin{stroke-dashoffset:0}
+@keyframes gpd{to{stroke-dashoffset:0}}
+.ct{display:grid;grid-template-columns:.9fr 1.1fr;gap:6vw;align-items:start}
+.cl{position:sticky;top:130px}
+.nx{list-style:none;padding:0;margin:48px 0 0;counter-reset:n}
+.nx li{position:relative;padding:0 0 30px 46px;counter-increment:n}
 .nx li::before{content:counter(n);position:absolute;left:0;top:0;width:30px;height:30px;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:13px;background:var(--bg);animation:np 6s infinite;animation-delay:calc(var(--i)*2s)}
 .nx li:not(:last-child)::after{content:"";position:absolute;left:15px;top:32px;bottom:2px;width:1px;background:var(--line)}
-.nx b{display:block;font-weight:500}.nx span{color:var(--mut);font-size:15px}.dr{color:var(--mut);margin:12px 0 0}
+.nx b{display:block;font-weight:500}
+.nx span{color:var(--mut);font-size:15px}
+.dr{color:var(--mut);margin:12px 0 0}
 @keyframes np{0%,30%{border-color:var(--blue);color:var(--blue)}36%,100%{border-color:var(--ink);color:var(--ink)}}
 .wz{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,3vw,42px);min-height:560px}
-.pb{display:flex;gap:6px;margin-bottom:34px}.pb i{flex:1;height:3px;border-radius:2px;background:var(--line);position:relative;overflow:hidden}
-.pb i::after{content:"";position:absolute;inset:0;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--e)}.pb i.on::after{transform:none}
-.st{animation:sin .6s var(--e)}.st.rv2{animation-name:sib}@keyframes sin{from{opacity:0;transform:translateX(26px)}}@keyframes sib{from{opacity:0;transform:translateX(-26px)}}
-.wz h3{font-size:clamp(1.5rem,2.4vw,2.1rem);margin:0 0 8px;outline:0}.sb{color:var(--mut);margin:0 0 28px}
+.pb{display:flex;gap:6px;margin-bottom:34px}
+.pb i{flex:1;height:3px;border-radius:2px;background:var(--line);position:relative;overflow:hidden}
+.pb i::after{content:"";position:absolute;inset:0;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--e)}
+.pb i.on::after{transform:none}
+.st{animation:sin .6s var(--e)}
+.st.rv2{animation-name:sib}
+@keyframes sin{from{opacity:0;transform:translateX(26px)}}
+@keyframes sib{from{opacity:0;transform:translateX(-26px)}}
+.wz h3{font-size:clamp(1.5rem,2.4vw,2.1rem);margin:0 0 8px;outline:0}
+.sb{color:var(--mut);margin:0 0 28px}
 .op{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .op button{text-align:left;padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--bg);color:var(--ink);font:inherit;cursor:pointer;transition:border-color .3s,transform .4s var(--e),background .3s}
-.op button:hover{border-color:var(--ink);transform:translateY(-3px)}.op button.on{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 10%,var(--bg))}
-.op b{display:block;font-weight:500;font-size:1.15rem;margin-bottom:6px}.op span{color:var(--mut);font-size:14px;line-height:1.45;display:block}
+.op button:hover{border-color:var(--ink);transform:translateY(-3px)}
+.op button.on{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 10%,var(--bg))}
+.op b{display:block;font-weight:500;font-size:1.15rem;margin-bottom:6px}
+.op span{color:var(--mut);font-size:14px;line-height:1.45;display:block}
 .ch{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
 .ch button{padding:11px 18px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:15px;cursor:pointer;transition:all .35s var(--e)}
-.ch button:hover{border-color:var(--ink)}.ch button.on{background:var(--ink);color:var(--bg);border-color:var(--ink);transform:scale(1.04)}
+.ch button:hover{border-color:var(--ink)}
+.ch button.on{background:var(--ink);color:var(--bg);border-color:var(--ink);transform:scale(1.04)}
 .wz label{display:grid;gap:6px;font-size:14px;color:var(--mut);margin-bottom:16px}
 .wz input,.wz textarea{font:300 17px Manrope,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px;transition:border-color .3s}
-.wz input:focus,.wz textarea:focus{outline:0;border-color:var(--blue)}.wz textarea{min-height:110px;resize:vertical}#ms{width:100%;min-height:210px;font-size:15px}
-.nv{display:flex;justify-content:space-between;align-items:center;margin-top:28px}.bk{background:none;border:0;color:var(--mut);font:inherit;cursor:pointer;padding:0}.bk:hover{color:var(--ink)}
+.wz input:focus,.wz textarea:focus{outline:0;border-color:var(--blue)}
+.wz textarea{min-height:110px;resize:vertical}
+#ms{width:100%;min-height:210px;font-size:15px}
+.nv{display:flex;justify-content:space-between;align-items:center;margin-top:28px}
+.bk{background:none;border:0;color:var(--mut);font:inherit;cursor:pointer;padding:0}
+.bk:hover{color:var(--ink)}
 .er{color:#d5452f;font-size:14px;min-height:20px;margin:0}
-.ok{display:block;width:68px;height:68px;margin-bottom:22px}.ok circle,.ok path{fill:none;stroke:var(--blue);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:ckd 1s var(--e) forwards}.ok path{animation-delay:.55s}@keyframes ckd{to{stroke-dashoffset:0}}
+.ok{display:block;width:68px;height:68px;margin-bottom:22px}
+.ok circle,.ok path{fill:none;stroke:var(--blue);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:ckd 1s var(--e) forwards}
+.ok path{animation-delay:.55s}
+@keyframes ckd{to{stroke-dashoffset:0}}
 @media(max-width:900px){.ct{grid-template-columns:1fr}.cl{position:static}.op{grid-template-columns:1fr}}
-html:not(.ld) #ld{display:none}html.ld{overflow:hidden}.ld .l span{animation-play-state:paused}
+html:not(.ld) #ld{display:none}
+html.ld{overflow:hidden}
+.ld .l span{animation-play-state:paused}
 #ld{--glow:rgba(255,255,255,.34);position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:radial-gradient(ellipse 70% 60% at 50% 46%,#141414 0%,#0A0A0A 100%);transition:opacity .9s ease;cursor:pointer}
 #ld .wm{position:relative;display:flex;align-items:baseline;font:300 clamp(30px,10vw,128px)/1 Inter,'Helvetica Neue',Arial,sans-serif;letter-spacing:.14em;padding-left:.14em;color:#E2E2E2;white-space:nowrap;user-select:none;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
-#ld .lt{display:inline-block;opacity:0}#ld .it{font-style:italic;color:#fff}
+#ld .lt{display:inline-block;opacity:0}
+#ld .it{font-style:italic;color:#fff}
 .logo{display:inline-flex;align-items:baseline;font:300 18px/1 Inter,'Helvetica Neue',Arial,sans-serif;letter-spacing:.14em;padding-left:.14em;color:color-mix(in srgb,var(--ink) 78%,var(--bg))}
 .logo i{font-style:italic;color:var(--ink)}
-</style></head><body>
-<div id="ld" aria-hidden="true"><div class="wm"><span class="lt" style="margin-right:-.035em">V</span><span class="lt it" style="margin-right:.02em">A</span><span class="lt" style="margin-right:-.01em">L</span><span class="lt it" style="margin-right:.04em">I</span><span class="lt">N</span><span class="lt" style="margin-right:.01em">I</span><span class="lt">R</span></div></div>
-<header class="nav" id="nav"><a class="logo" href="#home" aria-label="Valinir"><span style="margin-right:-.035em">V</span><i style="margin-right:.02em">A</i><span style="margin-right:-.01em">L</span><i style="margin-right:.04em">I</i><span>N</span><span style="margin-right:.01em">I</span><span>R</span></a>
-<nav><a href="#solutions">Solutions</a><a href="#company">Company</a></nav>
-<a class="btn sm" href="#contact">Request access</a></header>
-<main id="top"><div data-v="home"><section class="hero"><canvas id="cv" aria-hidden="true"></canvas>
-<div class="tag">Sees and understands</div><div class="tag">Handles with care</div><div class="tag">Moves with balance</div><div class="tag">Recovers on its own</div>
-<div class="hud"><span>Live simulation</span><b id="st">Perceiving the scene</b><i><u id="pg"></u></i></div>
+</style>
+</head>
+<body>
+
+<div id="ld" aria-hidden="true">
+<div class="wm">
+<span class="lt" style="margin-right:-.035em">V</span><span class="lt it" style="margin-right:.02em">A</span><span class="lt" style="margin-right:-.01em">L</span><span class="lt it" style="margin-right:.04em">I</span><span class="lt">N</span><span class="lt" style="margin-right:.01em">I</span><span class="lt">R</span>
+</div>
+</div>
+
+<header class="nav" id="nav">
+<a class="logo" href="#home" aria-label="Valinir"><span style="margin-right:-.035em">V</span><i style="margin-right:.02em">A</i><span style="margin-right:-.01em">L</span><i style="margin-right:.04em">I</i><span>N</span><span style="margin-right:.01em">I</span><span>R</span></a>
+<nav>
+<a href="#solutions">Solutions</a>
+<a href="#company">Company</a>
+</nav>
+<a class="btn sm" href="#contact">Request access</a>
+</header>
+
+<main id="top">
+
+<div data-v="home">
+
+<section class="hero">
+<canvas id="cv" aria-hidden="true"></canvas>
+<div class="tag">Sees and understands</div>
+<div class="tag">Handles with care</div>
+<div class="tag">Moves with balance</div>
+<div class="tag">Recovers on its own</div>
+<div class="hud">
+<span>Live simulation</span>
+<b id="st">Perceiving the scene</b>
+<i><u id="pg"></u></i>
+</div>
 <div class="hc">
 <h1><span class="l"><span>Robots that</span></span><span class="l"><span style="animation-delay:.38s">finish the job.</span></span></h1>
 <p class="sub">Valinir builds the intelligence that makes humanoid robots dependable enough for real work: more time back for people, steadier operations for businesses.</p>
-<div class="cta"><a class="btn" href="#contact">Request early access</a><a class="ln" href="#solutions">Explore solutions</a></div>
-</div></section>
-<section class="sec"><div class="two"><h2>Valinir gives humanoid robots the intelligence to do real work.</h2><p class="lead" style="margin:0">We build Physical AI: software that lets a humanoid robot understand its surroundings, learn a task, handle everyday objects and complete the job on its own. In a home or a workplace, Valinir turns a capable machine into a dependable worker.</p></div></section>
-<section class="sec"><h2>How it works.</h2>
-<div class="three vz"><div><small>Step 1</small><svg class="mv" viewBox="0 0 230 84" aria-hidden="true"><path class="dm" pathLength="1" d="M8 70C50 72 62 18 110 30S180 66 222 14"/><circle class="f" r="4"><animateMotion dur="3.2s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.7;1" calcMode="linear" path="M8 70C50 72 62 18 110 30S180 66 222 14"/></circle></svg><h3>Show it the task</h3><p>Robots learn new skills by demonstration, the same way you would train a person.</p></div>
-<div><small>Step 2</small><svg class="mv" viewBox="0 0 230 84" aria-hidden="true"><rect class="bb" style="--i:0" x="10" y="60" width="22" height="20" rx="2"/><rect class="bb" style="--i:1" x="46" y="50" width="22" height="30" rx="2"/><rect class="bb" style="--i:2" x="82" y="40" width="22" height="40" rx="2"/><rect class="bb" style="--i:3" x="118" y="28" width="22" height="52" rx="2"/><rect class="bb" style="--i:4" x="154" y="18" width="22" height="62" rx="2"/><rect class="bb" style="--i:5" x="190" y="8" width="22" height="72" rx="2"/></svg><h3>It learns the job</h3><p>Our software turns what it has seen into a skill it can repeat, fitted to your space and your routine.</p></div>
-<div><small>Step 3</small><svg class="mv" viewBox="0 0 230 84" aria-hidden="true"><path d="M8 6h16v16h-16z"/><path class="a ck" pathLength="1" style="--i:0" d="M11 14l4 4l7-8"/><path style="stroke:var(--line)" d="M36 14H222"/><path d="M8 34h16v16h-16z"/><path class="a ck" pathLength="1" style="--i:1" d="M11 42l4 4l7-8"/><path style="stroke:var(--line)" d="M36 42H222"/><path d="M8 62h16v16h-16z"/><path class="a ck" pathLength="1" style="--i:2" d="M11 70l4 4l7-8"/><path style="stroke:var(--line)" d="M36 70H222"/></svg><h3>It does the work</h3><p>The robot carries out the task on its own, adjusts when something changes and keeps improving with experience.</p></div></div></section>
-<section class="sec"><div class="two"><div><h2>Better with every task.</h2><p class="lead" style="margin-top:26px">Every task a robot completes, and every slip it recovers from, adds to what the whole system knows. Dependability compounds with experience.</p></div>
-<div class="viz rv"><svg viewBox="0 0 520 300" aria-hidden="true"><path class="ax" d="M30 20V260H510"/><path class="cv" id="cvp"/><g id="dots"></g><text x="38" y="16" class="tx">Reliability</text><text x="440" y="282" class="tx">Experience</text></svg><small>Illustrative</small></div></div></section>
-<section class="sec"><div class="two">
+<div class="cta">
+<a class="btn" href="#contact">Request early access</a>
+<a class="ln" href="#solutions">Explore solutions</a>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="two">
+<h2>Valinir gives humanoid robots the intelligence to do real work.</h2>
+<p class="lead" style="margin:0">We build Physical AI: software that lets a humanoid robot understand its surroundings, learn a task, handle everyday objects and complete the job on its own. In a home or a workplace, Valinir turns a capable machine into a dependable worker.</p>
+</div>
+</section>
+
+<section class="sec">
+<h2>How it works.</h2>
+<div class="three vz">
+
+<div>
+<small>Step 1</small>
+<svg class="mv" viewBox="0 0 230 84" aria-hidden="true">
+<path class="dm" pathLength="1" d="M8 70C50 72 62 18 110 30S180 66 222 14"/>
+<circle class="f" r="4">
+<animateMotion dur="3.2s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.7;1" calcMode="linear" path="M8 70C50 72 62 18 110 30S180 66 222 14"/>
+</circle>
+</svg>
+<h3>Show it the task</h3>
+<p>Robots learn new skills by demonstration, the same way you would train a person.</p>
+</div>
+
+<div>
+<small>Step 2</small>
+<svg class="mv" viewBox="0 0 230 84" aria-hidden="true">
+<rect class="bb" style="--i:0" x="10" y="60" width="22" height="20" rx="2"/>
+<rect class="bb" style="--i:1" x="46" y="50" width="22" height="30" rx="2"/>
+<rect class="bb" style="--i:2" x="82" y="40" width="22" height="40" rx="2"/>
+<rect class="bb" style="--i:3" x="118" y="28" width="22" height="52" rx="2"/>
+<rect class="bb" style="--i:4" x="154" y="18" width="22" height="62" rx="2"/>
+<rect class="bb" style="--i:5" x="190" y="8" width="22" height="72" rx="2"/>
+</svg>
+<h3>It learns the job</h3>
+<p>Our software turns what it has seen into a skill it can repeat, fitted to your space and your routine.</p>
+</div>
+
+<div>
+<small>Step 3</small>
+<svg class="mv" viewBox="0 0 230 84" aria-hidden="true">
+<path d="M8 6h16v16h-16z"/>
+<path class="a ck" pathLength="1" style="--i:0" d="M11 14l4 4l7-8"/>
+<path style="stroke:var(--line)" d="M36 14H222"/>
+<path d="M8 34h16v16h-16z"/>
+<path class="a ck" pathLength="1" style="--i:1" d="M11 42l4 4l7-8"/>
+<path style="stroke:var(--line)" d="M36 42H222"/>
+<path d="M8 62h16v16h-16z"/>
+<path class="a ck" pathLength="1" style="--i:2" d="M11 70l4 4l7-8"/>
+<path style="stroke:var(--line)" d="M36 70H222"/>
+</svg>
+<h3>It does the work</h3>
+<p>The robot carries out the task on its own, adjusts when something changes and keeps improving with experience.</p>
+</div>
+
+</div>
+</section>
+
+<section class="sec">
+<div class="two">
+<div>
+<h2>Better with every task.</h2>
+<p class="lead" style="margin-top:26px">Every task a robot completes, and every slip it recovers from, adds to what the whole system knows. Dependability compounds with experience.</p>
+</div>
+<div class="viz rv">
+<svg viewBox="0 0 520 300" aria-hidden="true">
+<path class="ax" d="M30 20V260H510"/>
+<path class="cv" id="cvp"/>
+<g id="dots"></g>
+<text x="38" y="16" class="tx">Reliability</text>
+<text x="440" y="282" class="tx">Experience</text>
+</svg>
+<small>Illustrative</small>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="two">
 <div>
 <h2>It adapts when things change.</h2>
 <p>Real life is unpredictable. When something slips or gets in the way, a Valinir robot adjusts and finishes the task. Run the simulation and try it.</p>
-<div class="acts"><button class="btn" style="border:0;cursor:pointer" id="go">Run the task</button><button class="btn" style="border:0;cursor:pointer;background:#4a5cff;color:#fff" id="slip">Make it slip</button></div>
+<div class="acts">
+<button class="btn" style="border:0;cursor:pointer" id="go">Run the task</button>
+<button class="btn" style="border:0;cursor:pointer;background:#4a5cff;color:#fff" id="slip">Make it slip</button>
 </div>
-<div class="sim" aria-live="polite"><header><span>Simulated task</span><span>Put the cup on the shelf</span></header><ul id="log"></ul><svg id="gf" viewBox="0 0 300 64" aria-hidden="true"><text x="0" y="10" class="tx">Grip force</text><path class="ax" d="M0 62H300"/><path id="gp" class="gp" pathLength="1" d=""/></svg></div>
-</div></section>
-<section class="sec"><h2>What it means for you.</h2>
-<div class="three vz rv"><div><small>Time</small><svg class="rg" viewBox="0 0 120 120" aria-hidden="true"><circle class="rb" cx="60" cy="60" r="48"/><circle class="ra" cx="60" cy="60" r="48"/><text x="60" y="62" text-anchor="middle" class="rn">2 hrs</text><text x="60" y="80" text-anchor="middle" class="tx">a day</text></svg><h3>About <span class="cnt" data-to="726">0</span> hours a year.</h3><p>The average American spends close to two hours a day on household work. That is time for family, rest and the work that matters.</p></div>
-<div><small>Steadiness</small><div class="dp" id="dp"></div><h3>More than 1 in 20.</h3><p>That is how many leisure and hospitality jobs turn over every month. A robot brings the same standard to every shift.</p></div>
-<div><small>Quality</small><svg class="mv" viewBox="0 0 230 84" aria-hidden="true"><rect class="bb" style="--i:0" x="8" y="22" width="11" height="58" rx="2"/><rect class="bb" style="--i:1" x="26" y="22" width="11" height="58" rx="2"/><rect class="bb" style="--i:2" x="44" y="22" width="11" height="58" rx="2"/><rect class="bb" style="--i:3" x="62" y="22" width="11" height="58" rx="2"/><rect class="bb" style="--i:4" x="80" y="22" width="11" height="58" rx="2"/><rect class="bb" style="--i:5" x="98" y="22" width="11" height="58" rx="2"/><rect class="bb" style="--i:6" x="116" y="22" width="11" height="58" rx="2"/><rect class="bb" style="--i:7" x="134" y="22" width="11" height="58" rx="2"/><rect class="bb" style="--i:8" x="152" y="22" width="11" height="58" rx="2"/><rect class="bb" style="--i:9" x="170" y="22" width="11" height="58" rx="2"/><rect class="bb" style="--i:10" x="188" y="22" width="11" height="58" rx="2"/><rect class="bb" style="--i:11" x="206" y="22" width="11" height="58" rx="2"/></svg><h3>The same standard, every time.</h3><p>Each task is tested until it is dependable, then deployed and supported by our team.</p></div></div>
-<p class="note">Sources: U.S. Bureau of Labor Statistics, American Time Use Survey 2025 and Job Openings and Labor Turnover Survey.</p></section>
-<section class="sec"><h2>From the home to the workplace.</h2>
-<div class="ap"><div><small>Household</small><h3>Your time, given back.</h3><p>Tidying, laundry, dishes, fetching and carrying. The daily chores that fill evenings and weekends, handled.</p></div>
-<div><small>Business</small><h3>Dependable capacity, on demand.</h3><p>Restocking, staging, material handling and facility upkeep, with consistent output shift after shift.</p></div></div>
-<p class="note"><a class="ln" href="#solutions">Explore solutions</a></p></section>
-<section class="end"><h2>Ready to put robots to work?</h2><p>Tell us the job. We’ll show you what dependable looks like.</p><a class="btn b" href="#contact">Request early access</a></section>
 </div>
+
+<div class="sim" aria-live="polite">
+<header>
+<span>Simulated task</span>
+<span>Put the cup on the shelf</span>
+</header>
+<ul id="log"></ul>
+<svg id="gf" viewBox="0 0 300 64" aria-hidden="true">
+<text x="0" y="10" class="tx">Grip force</text>
+<path class="ax" d="M0 62H300"/>
+<path id="gp" class="gp" pathLength="1" d=""/>
+</svg>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<h2>What it means for you.</h2>
+<div class="three vz rv">
+
+<div>
+<small>Time</small>
+<svg class="rg" viewBox="0 0 120 120" aria-hidden="true">
+<circle class="rb" cx="60" cy="60" r="48"/>
+<circle class="ra" cx="60" cy="60" r="48"/>
+<text x="60" y="62" text-anchor="middle" class="rn">2 hrs</text>
+<text x="60" y="80" text-anchor="middle" class="tx">a day</text>
+</svg>
+<h3>About <span class="cnt" data-to="726">0</span> hours a year.</h3>
+<p>The average American spends close to two hours a day on household work. That is time for family, rest and the work that matters.</p>
+</div>
+
+<div>
+<small>Steadiness</small>
+<div class="dp" id="dp"></div>
+<h3>More than 1 in 20.</h3>
+<p>That is how many leisure and hospitality jobs turn over every month. A robot brings the same standard to every shift.</p>
+</div>
+
+<div>
+<small>Quality</small>
+<svg class="mv" viewBox="0 0 230 84" aria-hidden="true">
+<rect class="bb" style="--i:0" x="8" y="22" width="11" height="58" rx="2"/>
+<rect class="bb" style="--i:1" x="26" y="22" width="11" height="58" rx="2"/>
+<rect class="bb" style="--i:2" x="44" y="22" width="11" height="58" rx="2"/>
+<rect class="bb" style="--i:3" x="62" y="22" width="11" height="58" rx="2"/>
+<rect class="bb" style="--i:4" x="80" y="22" width="11" height="58" rx="2"/>
+<rect class="bb" style="--i:5" x="98" y="22" width="11" height="58" rx="2"/>
+<rect class="bb" style="--i:6" x="116" y="22" width="11" height="58" rx="2"/>
+<rect class="bb" style="--i:7" x="134" y="22" width="11" height="58" rx="2"/>
+<rect class="bb" style="--i:8" x="152" y="22" width="11" height="58" rx="2"/>
+<rect class="bb" style="--i:9" x="170" y="22" width="11" height="58" rx="2"/>
+<rect class="bb" style="--i:10" x="188" y="22" width="11" height="58" rx="2"/>
+<rect class="bb" style="--i:11" x="206" y="22" width="11" height="58" rx="2"/>
+</svg>
+<h3>The same standard, every time.</h3>
+<p>Each task is tested until it is dependable, then deployed and supported by our team.</p>
+</div>
+
+</div>
+<p class="note">Sources: U.S. Bureau of Labor Statistics, American Time Use Survey 2025 and Job Openings and Labor Turnover Survey.</p>
+</section>
+
+<section class="sec">
+<h2>From the home to the workplace.</h2>
+<div class="ap">
+<div>
+<small>Household</small>
+<h3>Your time, given back.</h3>
+<p>Tidying, laundry, dishes, fetching and carrying. The daily chores that fill evenings and weekends, handled.</p>
+</div>
+<div>
+<small>Business</small>
+<h3>Dependable capacity, on demand.</h3>
+<p>Restocking, staging, material handling and facility upkeep, with consistent output shift after shift.</p>
+</div>
+</div>
+<p class="note"><a class="ln" href="#solutions">Explore solutions</a></p>
+</section>
+
+<section class="end">
+<h2>Ready to put robots to work?</h2>
+<p>Tell us the job. We’ll show you what dependable looks like.</p>
+<a class="btn b" href="#contact">Request early access</a>
+</section>
+
+</div>
+
 <div data-v="solutions" hidden>
-<section class="sec top"><h2>Solutions for the home and the workplace.</h2><p class="lead">Every Valinir capability is built around a real task, tested until it is dependable, then deployed and supported by our team.</p>
-<div class="ap"><div><small>Household</small><h3>Your time, given back.</h3><p>For busy families and professionals who would rather spend evenings and weekends on what matters.</p><ul class="own" style="margin-top:28px"><li>Tidying and organizing</li><li>Laundry and folding</li><li>Dishes and kitchen help</li><li>Fetching and carrying</li></ul></div>
-<div><small>Business</small><h3>Dependable capacity, on demand.</h3><p>For retail, hospitality, logistics and facilities teams that need consistent output, shift after shift.</p><ul class="own" style="margin-top:28px"><li>Restocking and shelving</li><li>Staging and moving materials</li><li>Facility upkeep</li><li>Repetitive handling</li></ul></div></div></section>
-<section class="sec"><h2>How we work with you.</h2>
-<div class="three"><div><small>Step 1</small><h3>Tell us the job</h3><p>Describe the task and the setting. We’ll tell you what is possible today and what is coming.</p></div>
-<div><small>Step 2</small><h3>We build and test it</h3><p>We fit the capability to your space and test it until it meets our standard.</p></div>
-<div><small>Step 3</small><h3>We deploy and support it</h3><p>Your robot goes to work, and our team monitors, updates and improves it over time.</p></div></div></section>
-<section class="end"><h2>Have a job in mind?</h2><p>Tell us about it and we’ll reply with what’s possible.</p><a class="btn b" href="#contact">Request early access</a></section>
+
+<section class="sec top">
+<h2>Solutions for the home and the workplace.</h2>
+<p class="lead">Every Valinir capability is built around a real task, tested until it is dependable, then deployed and supported by our team.</p>
+<div class="ap">
+
+<div>
+<small>Household</small>
+<h3>Your time, given back.</h3>
+<p>For busy families and professionals who would rather spend evenings and weekends on what matters.</p>
+<ul class="own" style="margin-top:28px">
+<li>Tidying and organizing</li>
+<li>Laundry and folding</li>
+<li>Dishes and kitchen help</li>
+<li>Fetching and carrying</li>
+</ul>
 </div>
+
+<div>
+<small>Business</small>
+<h3>Dependable capacity, on demand.</h3>
+<p>For retail, hospitality, logistics and facilities teams that need consistent output, shift after shift.</p>
+<ul class="own" style="margin-top:28px">
+<li>Restocking and shelving</li>
+<li>Staging and moving materials</li>
+<li>Facility upkeep</li>
+<li>Repetitive handling</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<section class="sec">
+<h2>How we work with you.</h2>
+<div class="three">
+
+<div>
+<small>Step 1</small>
+<h3>Tell us the job</h3>
+<p>Describe the task and the setting. We’ll tell you what is possible today and what is coming.</p>
+</div>
+
+<div>
+<small>Step 2</small>
+<h3>We build and test it</h3>
+<p>We fit the capability to your space and test it until it meets our standard.</p>
+</div>
+
+<div>
+<small>Step 3</small>
+<h3>We deploy and support it</h3>
+<p>Your robot goes to work, and our team monitors, updates and improves it over time.</p>
+</div>
+
+</div>
+</section>
+
+<section class="end">
+<h2>Have a job in mind?</h2>
+<p>Tell us about it and we’ll reply with what’s possible.</p>
+<a class="btn b" href="#contact">Request early access</a>
+</section>
+
+</div>
+
 <div data-v="company" hidden>
-<section class="sec top"><h2>Physical AI for everyday work.</h2><p class="lead">Valinir is a Physical AI and humanoid robotics company. Our goal is a scalable intelligence platform that turns compatible humanoid robots into capable, autonomous workers across industries, so people can spend their time on what matters most.</p></section>
-<section class="sec"><div class="three"><div><small>Reliability</small><h3>Dependable by design</h3><p>A capability goes live only when it performs reliably in the real world.</p></div>
-<div><small>Design</small><h3>Built for people</h3><p>Robots that fit human spaces, tasks and routines, with nothing rebuilt around them.</p></div>
-<div><small>Progress</small><h3>Always improving</h3><p>Every completed task adds to what the whole system knows.</p></div></div>
-<p class="note">We work with leading humanoid platforms, beginning with the Unitree G1 EDU, so our intelligence can reach more people sooner.</p></section>
-<section class="end"><h2>Build the future of work with us.</h2><p>Households, businesses, partners and investors are all welcome.</p><a class="btn b" href="#contact">Get in touch</a></section>
+
+<section class="sec top">
+<h2>Physical AI for everyday work.</h2>
+<p class="lead">Valinir is a Physical AI and humanoid robotics company. Our goal is a scalable intelligence platform that turns compatible humanoid robots into capable, autonomous workers across industries, so people can spend their time on what matters most.</p>
+</section>
+
+<section class="sec">
+<div class="three">
+
+<div>
+<small>Reliability</small>
+<h3>Dependable by design</h3>
+<p>A capability goes live only when it performs reliably in the real world.</p>
 </div>
+
+<div>
+<small>Design</small>
+<h3>Built for people</h3>
+<p>Robots that fit human spaces, tasks and routines, with nothing rebuilt around them.</p>
+</div>
+
+<div>
+<small>Progress</small>
+<h3>Always improving</h3>
+<p>Every completed task adds to what the whole system knows.</p>
+</div>
+
+</div>
+
+<p class="note">We are building a hardware-agnostic intelligence platform for a new generation of humanoids, with the ambition to support platforms from Unitree and AGIBOT to Tesla Optimus and beyond.</p>
+
+</section>
+
+<section class="end">
+<h2>Build the future of work with us.</h2>
+<p>Households, businesses, partners and investors are all welcome.</p>
+<a class="btn b" href="#contact">Get in touch</a>
+</section>
+
+</div>
+
 <div data-v="contact" hidden>
-<section class="sec top"><div class="ct">
-<div class="cl"><h2>Let’s put robots to work.</h2><p class="lead">Tell us what you have in mind. It takes about a minute, and every request is read by our team.</p>
-<ol class="nx"><li style="--i:0"><b>We read your request</b><span>Every message is reviewed by the Valinir team.</span></li><li style="--i:1"><b>We reply with what’s possible</b><span>What we can do today, and what is coming.</span></li><li style="--i:2"><b>We agree the next step together</b><span>A plan that fits your home, your business or your goals.</span></li></ol>
-<p class="dr">Prefer email? <a class="ln" href="mailto:hello@valinir.com">hello@valinir.com</a></p></div>
-<div class="wz" id="wz"></div></div></section>
-</div></main>
-<footer class="ft"><span>© 2026 Valinir</span><span><a href="#solutions">Solutions</a> &nbsp; <a href="#company">Company</a> &nbsp; <a href="#contact">Contact</a></span></footer>
+
+<section class="sec top">
+<div class="ct">
+<div class="cl">
+<h2>Let’s put robots to work.</h2>
+<p class="lead">Tell us what you have in mind. It takes about a minute, and every request is read by our team.</p>
+
+<ol class="nx">
+<li style="--i:0">
+<b>We read your request</b>
+<span>Every message is reviewed by the Valinir team.</span>
+</li>
+<li style="--i:1">
+<b>We reply with what’s possible</b>
+<span>What we can do today, and what is coming.</span>
+</li>
+<li style="--i:2">
+<b>We agree the next step together</b>
+<span>A plan that fits your home, your business or your goals.</span>
+</li>
+</ol>
+
+<p class="dr">Prefer email? <a class="ln" href="mailto:hello@valinir.com">hello@valinir.com</a></p>
+
+</div>
+<div class="wz" id="wz"></div>
+</div>
+</section>
+
+</div>
+</main>
+
+<footer class="ft">
+<span>© 2026 Valinir</span>
+<span>San Diego, California, USA</span>
+<span>
+<a href="#solutions">Solutions</a> &nbsp;
+<a href="#company">Company</a> &nbsp;
+<a href="#contact">Contact</a>
+</span>
+</footer>
+
 <script>
-(()=>{const q=s=>[...document.querySelectorAll(s)];
-const nav=q('#nav')[0],f=()=>nav.classList.toggle('s',scrollY>40);f();addEventListener('scroll',f,{passive:true});
-const L=q('#log')[0];let T=[];
-const gp=q('#gp')[0],run=(slip,fast)=>{T.forEach(clearTimeout);T=[];L.innerHTML='';gp.setAttribute('d',slip?'M0 60C28 58 36 26 66 22L130 20L152 54L176 24L300 20':'M0 60C28 58 36 26 66 22L300 20');gp.classList.remove('go','fin');void gp.getBoundingClientRect();gp.classList.add(fast?'fin':'go');const s=['Scene perceived','Reach path planned','Grasp attempted'];if(slip)s.push('Slip detected, grip force adjusted','Regrasp succeeded');else s.push('Grasp secured');s.push('Carried to the shelf','Placed and released');s.forEach((t,i)=>T.push(setTimeout(()=>{const li=document.createElement('li');li.textContent=t;if(t.startsWith('Slip'))li.className='w';L.appendChild(li)},fast?0:i*700)))};
-q('#go')[0].onclick=()=>run(false);q('#slip')[0].onclick=()=>run(true);run(false,true);
+(()=>{
+const q=s=>[...document.querySelectorAll(s)];
+
+const nav=q('#nav')[0],f=()=>nav.classList.toggle('s',scrollY>40);
+f();
+addEventListener('scroll',f,{passive:true});
+
+const L=q('#log')[0];
+let T=[];
+
+const gp=q('#gp')[0],run=(slip,fast)=>{
+T.forEach(clearTimeout);
+T=[];
+L.innerHTML='';
+gp.setAttribute('d',slip?'M0 60C28 58 36 26 66 22L130 20L152 54L176 24L300 20':'M0 60C28 58 36 26 66 22L300 20');
+gp.classList.remove('go','fin');
+void gp.getBoundingClientRect();
+gp.classList.add(fast?'fin':'go');
+const s=['Scene perceived','Reach path planned','Grasp attempted'];
+if(slip)s.push('Slip detected, grip force adjusted','Regrasp succeeded');
+else s.push('Grasp secured');
+s.push('Carried to the shelf','Placed and released');
+s.forEach((t,i)=>T.push(setTimeout(()=>{
+const li=document.createElement('li');
+li.textContent=t;
+if(t.startsWith('Slip'))li.className='w';
+L.appendChild(li)
+},fast?0:i*700)))
+};
+
+q('#go')[0].onclick=()=>run(false);
+q('#slip')[0].onclick=()=>run(true);
+run(false,true);
+
 const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
 const cv=q('#cv')[0],c=cv.getContext('2d'),hero=q('.hero')[0],tags=q('.tag'),st=q('#st')[0],pg=q('#pg')[0];
-let W,H,D,ink,blue,mob,CX,CY,Sc,cosY=1,sinY=0,cp=Math.cos(.1),sp=Math.sin(.1);const F=4;
-const rs=()=>{D=Math.min(devicePixelRatio||1,2);W=hero.clientWidth;H=hero.clientHeight;cv.width=W*D;cv.height=H*D;mob=W<900};
-const col=()=>{const s=getComputedStyle(document.documentElement);ink=s.getPropertyValue('--ink').trim();blue=s.getPropertyValue('--blue').trim()};
-rs();col();addEventListener('resize',rs);matchMedia('(prefers-color-scheme:dark)').addEventListener('change',col);
-const nz=(x,y,z)=>{const l=Math.hypot(x,y,z);return[x/l,y/l,z/l]};
-const arm=(sx,s,a1,a2,b)=>{const u=nz(s*Math.sin(a2),-Math.cos(a1),Math.sin(a1)),v=nz(s*Math.sin(a2*.5),-Math.cos(a1+b),Math.sin(a1+b)),e=[sx+u[0]*.3,1.42+u[1]*.3,u[2]*.3],w=[e[0]+v[0]*.27,e[1]+v[1]*.27,e[2]+v[2]*.27];return[[sx,1.42,0],e,w,[w[0]+v[0]*.1,w[1]+v[1]*.1,w[2]+v[2]*.1]]};
-const K=[[.08,.18,.25],[1.0,.12,.55],[1.5,.25,.3]],TL=[[0,0],[1.6,0],[3.4,1],[4.2,1],[6.4,2],[7.2,2],[9,0],[10,0]];
+
+let W,H,D,ink,blue,mob,CX,CY,Sc,cosY=1,sinY=0,cp=Math.cos(.1),sp=Math.sin(.1);
+const F=4;
+
+const rs=()=>{
+D=Math.min(devicePixelRatio||1,2);
+W=hero.clientWidth;
+H=hero.clientHeight;
+cv.width=W*D;
+cv.height=H*D;
+mob=W<900
+};
+
+const col=()=>{
+const s=getComputedStyle(document.documentElement);
+ink=s.getPropertyValue('--ink').trim();
+blue=s.getPropertyValue('--blue').trim()
+};
+
+rs();
+col();
+addEventListener('resize',rs);
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',col);
+
+const nz=(x,y,z)=>{
+const l=Math.hypot(x,y,z);
+return[x/l,y/l,z/l]
+};
+
+const arm=(sx,s,a1,a2,b)=>{
+const u=nz(s*Math.sin(a2),-Math.cos(a1),Math.sin(a1)),
+v=nz(s*Math.sin(a2*.5),-Math.cos(a1+b),Math.sin(a1+b)),
+e=[sx+u[0]*.3,1.42+u[1]*.3,u[2]*.3],
+w=[e[0]+v[0]*.27,e[1]+v[1]*.27,e[2]+v[2]*.27];
+return[[sx,1.42,0],e,w,[w[0]+v[0]*.1,w[1]+v[1]*.1,w[2]+v[2]*.1]]
+};
+
+const K=[[.08,.18,.25],[1.0,.12,.55],[1.5,.25,.3]],
+TL=[[0,0],[1.6,0],[3.4,1],[4.2,1],[6.4,2],[7.2,2],[9,0],[10,0]];
+
 const ss=x=>x*x*(3-2*x);
-const ang=t=>{let i=0;while(i<TL.length-2&&t>=TL[i+1][0])i++;const a=TL[i],b=TL[i+1],k=ss(Math.min(1,Math.max(0,(t-a[0])/(b[0]-a[0]))));return K[a[1]].map((v,j)=>v+(K[b[1]][j]-v)*k)};
+
+const ang=t=>{
+let i=0;
+while(i<TL.length-2&&t>=TL[i+1][0])i++;
+const a=TL[i],b=TL[i+1],k=ss(Math.min(1,Math.max(0,(t-a[0])/(b[0]-a[0]))));
+return K[a[1]].map((v,j)=>v+(K[b[1]][j]-v)*k)
+};
+
 const LN={5:.3,6:.27,7:.1,8:.3,9:.27,10:.1,17:.09},SP=.013;
-const SG=[[0,1.58,0,0,1.7,0,.085,.095,2,0],[0,1.47,0,0,1.58,0,.035,.035,0,0],[0,1.14,0,0,1.44,0,.165,.1,1,.25],[0,.93,0,0,1.14,0,.145,.09,1,-.1],[-.23,1.42,0,.23,1.42,0,.03,.03,0,0],
-[0,0,0,0,0,0,.042,.042,0,-.1],[0,0,0,0,0,0,.036,.036,0,-.1],[0,0,0,0,0,0,.034,.03,2,0],[0,0,0,0,0,0,.042,.042,0,-.1],[0,0,0,0,0,0,.036,.036,0,-.1],[0,0,0,0,0,0,.034,.03,2,0],
-[-.1,.95,0,-.1,.52,.03,.058,.058,0,-.2],[-.1,.52,.03,-.1,.08,0,.045,.045,0,-.15],[-.1,.04,-.03,-.1,.04,.14,.05,.026,2,0],
-[.1,.95,0,.1,.52,.03,.058,.058,0,-.2],[.1,.52,.03,.1,.08,0,.045,.045,0,-.15],[.1,.04,-.03,.1,.04,.14,.05,.026,2,0],[0,0,0,0,0,0,.035,.035,0,0]];
+
+const SG=[
+[0,1.58,0,0,1.7,0,.085,.095,2,0],
+[0,1.47,0,0,1.58,0,.035,.035,0,0],
+[0,1.14,0,0,1.44,0,.165,.1,1,.25],
+[0,.93,0,0,1.14,0,.145,.09,1,-.1],
+[-.23,1.42,0,.23,1.42,0,.03,.03,0,0],
+[0,0,0,0,0,0,.042,.042,0,-.1],
+[0,0,0,0,0,0,.036,.036,0,-.1],
+[0,0,0,0,0,0,.034,.03,2,0],
+[0,0,0,0,0,0,.042,.042,0,-.1],
+[0,0,0,0,0,0,.036,.036,0,-.1],
+[0,0,0,0,0,0,.034,.03,2,0],
+[-.1,.95,0,-.1,.52,.03,.058,.058,0,-.2],
+[-.1,.52,.03,-.1,.08,0,.045,.045,0,-.15],
+[-.1,.04,-.03,-.1,.04,.14,.05,.026,2,0],
+[.1,.95,0,.1,.52,.03,.058,.058,0,-.2],
+[.1,.52,.03,.1,.08,0,.045,.045,0,-.15],
+[.1,.04,-.03,.1,.04,.14,.05,.026,2,0],
+[0,0,0,0,0,0,.035,.035,0,0]
+];
+
 const H1=arm(.23,1,...K[1])[3],H2=arm(.23,1,...K[2])[3];
+
 SG.push([H2[0]-.3,H2[1]-.06,H2[2],H2[0]+.3,H2[1]-.06,H2[2],.004,.13,0,0]);
-const JT=[[0,0,.05,0,1.45,0],[1,0,.058],[2,0,.058],[1,1,.048],[2,1,.048],[1,2,.04],[2,2,.04],[0,0,.07,-.1,.95,0],[0,0,.07,.1,.95,0],[0,0,.06,-.1,.52,.03],[0,0,.06,.1,.52,.03],[0,0,.05,-.1,.08,0],[0,0,.05,.1,.08,0]];
+
+const JT=[
+[0,0,.05,0,1.45,0],
+[1,0,.058],
+[2,0,.058],
+[1,1,.048],
+[2,1,.048],
+[1,2,.04],
+[2,2,.04],
+[0,0,.07,-.1,.95,0],
+[0,0,.07,.1,.95,0],
+[0,0,.06,-.1,.52,.03],
+[0,0,.06,.1,.52,.03],
+[0,0,.05,-.1,.08,0],
+[0,0,.05,.1,.08,0]
+];
+
 const P=[],Q=[],rd=()=>[(Math.random()-.5)*5,(Math.random()-.5)*4,(Math.random()-.5)*5];
-SG.forEach((g,i)=>{const L=LN[i]||Math.hypot(g[3]-g[0],g[4]-g[1],g[5]-g[2]),R=Math.max(g[6],g[7]),nr=Math.max(3,Math.round(L/SP)),m=i==18?16:Math.max(9,Math.round(6.283*R/SP));
-for(let a=0;a<=nr;a++){const t=a/nr,pf=(g[8]==2?Math.sqrt(Math.max(0,1-(2*t-1)**2)):g[8]==1?Math.sqrt(1-(2*t-1)**4):1)*(1+g[9]*(t-.5));if(g[8]&&pf<.05)continue;
-for(let j=0;j<m;j++){const th=(j+(a%2)/2)/m*6.283,c0=Math.cos(th),s0=Math.sin(th),fl=i==17?2:(i==0&&t>.34&&t<.62&&s0<-.35)||(i==2&&t>.55&&t<.7&&s0<-.8&&Math.abs(c0)<.25)?1:0;P.push([i,t,c0,s0,...rd(),fl,pf])}}});
-JT.forEach((j,i)=>{const n=Math.max(5,Math.round(j[2]*3.1416/SP));for(let a=1;a<n;a++){const ph=a/n*3.1416,m=Math.max(5,Math.round(6.283*j[2]*Math.sin(ph)/SP));for(let b=0;b<m;b++){const th=(b+(a%2)/2)/m*6.283;Q.push([i,Math.sin(ph)*Math.cos(th),Math.cos(ph),Math.sin(ph)*Math.sin(th),...rd()])}}});
-const FL=[];for(let i=0;i<480;i++){const r=[.5,.8,1.1][i%3]+(Math.random()-.5)*.012,a=Math.random()*6.283;FL.push([Math.cos(a)*r,Math.sin(a)*r])}
-const setSeg=(i,a,b)=>{const g=SG[i];g[0]=a[0];g[1]=a[1];g[2]=a[2];g[3]=b[0];g[4]=b[1];g[5]=b[2]};
-const PH=[[0,'Perceiving the scene'],[1.6,'Planning the reach'],[3.4,'Grasping the cup'],[4.4,'Carrying to the shelf'],[6.4,'Placing and releasing'],[7.2,'Task complete']];
-const pr=(x,y,z)=>{const X=x*cosY+z*sinY,Z0=-x*sinY+z*cosY,Y0=y-.9,Y=Y0*cp-Z0*sp,Z=Y0*sp+Z0*cp,k=F/(F+Z);return[CX+X*k*Sc,CY-Y*k*Sc]};
-let mx=.6,yaw=0,ph=-1,hl=[],dd=0,ys=0,ca=1,t0=1e12;const FR=[];
+
+SG.forEach((g,i)=>{
+const L=LN[i]||Math.hypot(g[3]-g[0],g[4]-g[1],g[5]-g[2]),
+R=Math.max(g[6],g[7]),
+nr=Math.max(3,Math.round(L/SP)),
+m=i==18?16:Math.max(9,Math.round(6.283*R/SP));
+
+for(let a=0;a<=nr;a++){
+const t=a/nr,pf=(g[8]==2?Math.sqrt(Math.max(0,1-(2*t-1)**2)):g[8]==1?Math.sqrt(1-(2*t-1)**4):1)*(1+g[9]*(t-.5));
+if(g[8]&&pf<.05)continue;
+for(let j=0;j<m;j++){
+const th=(j+(a%2)/2)/m*6.283,c0=Math.cos(th),s0=Math.sin(th),
+fl=i==17?2:(i==0&&t>.34&&t<.62&&s0<-.35)||(i==2&&t>.55&&t<.7&&s0<-.8&&Math.abs(c0)<.25)?1:0;
+P.push([i,t,c0,s0,...rd(),fl,pf])
+}
+}
+});
+
+JT.forEach((j,i)=>{
+const n=Math.max(5,Math.round(j[2]*3.1416/SP));
+for(let a=1;a<n;a++){
+const ph=a/n*3.1416,m=Math.max(5,Math.round(6.283*j[2]*Math.sin(ph)/SP));
+for(let b=0;b<m;b++){
+const th=(b+(a%2)/2)/m*6.283;
+Q.push([i,Math.sin(ph)*Math.cos(th),Math.cos(ph),Math.sin(ph)*Math.sin(th),...rd()])
+}
+}
+});
+
+const FL=[];
+for(let i=0;i<480;i++){
+const r=[.5,.8,1.1][i%3]+(Math.random()-.5)*.012,a=Math.random()*6.283;
+FL.push([Math.cos(a)*r,Math.sin(a)*r])
+}
+
+const setSeg=(i,a,b)=>{
+const g=SG[i];
+g[0]=a[0];g[1]=a[1];g[2]=a[2];
+g[3]=b[0];g[4]=b[1];g[5]=b[2]
+};
+
+const PH=[
+[0,'Perceiving the scene'],
+[1.6,'Planning the reach'],
+[3.4,'Grasping the cup'],
+[4.4,'Carrying to the shelf'],
+[6.4,'Placing and releasing'],
+[7.2,'Task complete']
+];
+
+const pr=(x,y,z)=>{
+const X=x*cosY+z*sinY,Z0=-x*sinY+z*cosY,Y0=y-.9,Y=Y0*cp-Z0*sp,Z=Y0*sp+Z0*cp,k=F/(F+Z);
+return[CX+X*k*Sc,CY-Y*k*Sc]
+};
+
+let mx=.6,yaw=0,ph=-1,hl=[],dd=0,ys=0,ca=1,t0=1e12;
+const FR=[];
+
 addEventListener('pointermove',e=>{mx=e.clientX/innerWidth});
 
-const pt=(x,y,z,a,b,n,p,fl)=>{x+=p[4]*dd;y+=p[5]*dd;z+=p[6]*dd;
+const pt=(x,y,z,a,b,n,p,fl)=>{
+x+=p[4]*dd;
+y+=p[5]*dd;
+z+=p[6]*dd;
+
 const X=x*cosY+z*sinY,Z0=-x*sinY+z*cosY,Y0=y-.9,Y=Y0*cp-Z0*sp,Z=Y0*sp+Z0*cp,k=F/(F+Z),px=CX+X*k*Sc,py=CY-Y*k*Sc,nv=-a*sinY+n*cosY,e=1-Math.abs(nv),al=(.08+.85*e*e+.3*Math.max(0,-nv))*Math.min(1,.5+(k-.8)*1.3)*(1-dd*.45);
+
 if(fl==2){hl.push(px,py,k,ca*Math.min(1,.5+al));return}
 if(fl||(dd<.3&&Math.abs(y-ys)<.03)){hl.push(px,py,k,Math.min(1,.45+al));return}
-c.globalAlpha=al;const z1=Math.max(1,1.4*k);c.fillRect(px,py,z1,z1)};
-const draw=now=>{if(!W||scrollY>H*1.3)return;
-const ts=Math.max(0,(now-t0)/1000),t=rm?5:ts%10,sc=Math.min(1,scrollY/H*1.3);dd=Math.max(sc,rm?0:1-ss(Math.min(1,ts/2.8)));
-Sc=Math.min(H*.38,W*.55);CX=mob?W*.5:W*.7;CY=mob?H*.36:H*.46;
-yaw+=((mx-.5)*.9+Math.sin(ts*.25)*.3+.45-yaw)*.04;cosY=Math.cos(yaw);sinY=Math.sin(yaw);
+c.globalAlpha=al;
+const z1=Math.max(1,1.4*k);
+c.fillRect(px,py,z1,z1)
+};
+
+const draw=now=>{
+if(!W||scrollY>H*1.3)return;
+
+const ts=Math.max(0,(now-t0)/1000),t=rm?5:ts%10,sc=Math.min(1,scrollY/H*1.3);
+
+dd=Math.max(sc,rm?0:1-ss(Math.min(1,ts/2.8)));
+
+Sc=Math.min(H*.38,W*.55);
+CX=mob?W*.5:W*.7;
+CY=mob?H*.36:H*.46;
+
+yaw+=((mx-.5)*.9+Math.sin(ts*.25)*.3+.45-yaw)*.04;
+cosY=Math.cos(yaw);
+sinY=Math.sin(yaw);
+
 const R=arm(.23,1,...ang(t)),Lw=arm(-.23,-1,.1+.05*Math.sin(ts*.8),.2,.25);
-setSeg(5,Lw[0],Lw[1]);setSeg(6,Lw[1],Lw[2]);setSeg(7,Lw[2],Lw[3]);setSeg(8,R[0],R[1]);setSeg(9,R[1],R[2]);setSeg(10,R[2],R[3]);
-const cp0=t<4.2?H1:t<6.4?R[3]:H2;setSeg(17,[cp0[0],cp0[1]-.045,cp0[2]],[cp0[0],cp0[1]+.045,cp0[2]]);
-ca=t<1.6?ss(t/1.6):t>9.3?1-ss((t-9.3)/.7):1;ys=(ts%4)/4*2.1-.15;
-SG.forEach((g,i)=>{let dx=g[3]-g[0],dy=g[4]-g[1],dz=g[5]-g[2];const l=Math.hypot(dx,dy,dz)||1;dx/=l;dy/=l;dz/=l;const r=Math.abs(dz)>.8?[0,1,0]:[0,0,1];let ux=dy*r[2]-dz*r[1],uy=dz*r[0]-dx*r[2],uz=dx*r[1]-dy*r[0];const ul=Math.hypot(ux,uy,uz)||1;ux/=ul;uy/=ul;uz/=ul;
-FR[i]=[g[0],g[1],g[2],g[3]-g[0],g[4]-g[1],g[5]-g[2],ux,uy,uz,dy*uz-dz*uy,dz*ux-dx*uz,dx*uy-dy*ux]});
+
+setSeg(5,Lw[0],Lw[1]);
+setSeg(6,Lw[1],Lw[2]);
+setSeg(7,Lw[2],Lw[3]);
+setSeg(8,R[0],R[1]);
+setSeg(9,R[1],R[2]);
+setSeg(10,R[2],R[3]);
+
+const cp0=t<4.2?H1:t<6.4?R[3]:H2;
+setSeg(17,[cp0[0],cp0[1]-.045,cp0[2]],[cp0[0],cp0[1]+.045,cp0[2]]);
+
+ca=t<1.6?ss(t/1.6):t>9.3?1-ss((t-9.3)/.7):1;
+ys=(ts%4)/4*2.1-.15;
+
+SG.forEach((g,i)=>{
+let dx=g[3]-g[0],dy=g[4]-g[1],dz=g[5]-g[2];
+const l=Math.hypot(dx,dy,dz)||1;
+dx/=l;dy/=l;dz/=l;
+
+const r=Math.abs(dz)>.8?[0,1,0]:[0,0,1];
+let ux=dy*r[2]-dz*r[1],uy=dz*r[0]-dx*r[2],uz=dx*r[1]-dy*r[0];
+const ul=Math.hypot(ux,uy,uz)||1;
+ux/=ul;uy/=ul;uz/=ul;
+
+FR[i]=[g[0],g[1],g[2],g[3]-g[0],g[4]-g[1],g[5]-g[2],ux,uy,uz,dy*uz-dz*uy,dz*ux-dx*uz,dx*uy-dy*ux]
+});
+
 const JC=JT.map(j=>j[0]==0?[j[3],j[4],j[5]]:(j[0]==1?Lw:R)[j[1]]);
-c.setTransform(D,0,0,D,0,0);c.clearRect(0,0,W,H);c.fillStyle=ink;hl=[];
-for(const p of FL){const X=p[0]*cosY+p[1]*sinY,Z0=-p[0]*sinY+p[1]*cosY,Y0=-.9,Y=Y0*cp-Z0*sp,Z=Y0*sp+Z0*cp,k=F/(F+Z);c.globalAlpha=.22*(1-dd);c.fillRect(CX+X*k*Sc,CY-Y*k*Sc,1.2,1.2)}
-for(const p of P){const g=SG[p[0]],f=FR[p[0]],t=p[1],a=p[2]*g[6]*p[8],b=p[3]*g[7]*p[8];
-pt(f[0]+f[3]*t+a*f[6]+b*f[9],f[1]+f[4]*t+a*f[7]+b*f[10],f[2]+f[5]*t+a*f[8]+b*f[11],p[2]*f[6]+p[3]*f[9],0,p[2]*f[8]+p[3]*f[11],p,p[7])}
-for(const q of Q){const j=JT[q[0]],C=JC[q[0]];pt(C[0]+q[1]*j[2],C[1]+q[2]*j[2],C[2]+q[3]*j[2],q[1],q[2],q[3],q,1)}
-c.fillStyle=blue;for(let i=0;i<hl.length;i+=4){c.globalAlpha=.95*hl[i+3];const z1=Math.max(1.5,2.1*hl[i+2]);c.fillRect(hl[i],hl[i+1],z1,z1)}
+
+c.setTransform(D,0,0,D,0,0);
+c.clearRect(0,0,W,H);
+c.fillStyle=ink;
+hl=[];
+
+for(const p of FL){
+const X=p[0]*cosY+p[1]*sinY,Z0=-p[0]*sinY+p[1]*cosY,Y0=-.9,Y=Y0*cp-Z0*sp,Z=Y0*sp+Z0*cp,k=F/(F+Z);
+c.globalAlpha=.22*(1-dd);
+c.fillRect(CX+X*k*Sc,CY-Y*k*Sc,1.2,1.2)
+}
+
+for(const p of P){
+const g=SG[p[0]],f=FR[p[0]],t=p[1],a=p[2]*g[6]*p[8],b=p[3]*g[7]*p[8];
+pt(f[0]+f[3]*t+a*f[6]+b*f[9],f[1]+f[4]*t+a*f[7]+b*f[10],f[2]+f[5]*t+a*f[8]+b*f[11],p[2]*f[6]+p[3]*f[9],0,p[2]*f[8]+p[3]*f[11],p,p[7])
+}
+
+for(const q of Q){
+const j=JT[q[0]],C=JC[q[0]];
+pt(C[0]+q[1]*j[2],C[1]+q[2]*j[2],C[2]+q[3]*j[2],q[1],q[2],q[3],q,1)
+}
+
+c.fillStyle=blue;
+
+for(let i=0;i<hl.length;i+=4){
+c.globalAlpha=.95*hl[i+3];
+const z1=Math.max(1.5,2.1*hl[i+2]);
+c.fillRect(hl[i],hl[i+1],z1,z1)
+}
+
 c.globalAlpha=1;
-if(!mob){const J=[[0,1.74,0],R[3],[0,1.03,0],[.1,.12,0]];tags.forEach((e,i)=>{const o=pr(...J[i]);e.style.transform='translate('+(o[0]+10)+'px,'+(o[1]-9)+'px)'});
-let n=0;PH.forEach((a,i)=>{if(t>=a[0])n=i});if(n!=ph){ph=n;st.textContent=PH[n][1]}pg.style.width=t*10+'%'}};
+
+if(!mob){
+const J=[[0,1.74,0],R[3],[0,1.03,0],[.1,.12,0]];
+tags.forEach((e,i)=>{
+const o=pr(...J[i]);
+e.style.transform='translate('+(o[0]+10)+'px,'+(o[1]-9)+'px)'
+});
+
+let n=0;
+PH.forEach((a,i)=>{if(t>=a[0])n=i});
+if(n!=ph){ph=n;st.textContent=PH[n][1]}
+pg.style.width=t*10+'%'
+}
+};
+
 const loop=n=>{draw(n);requestAnimationFrame(loop)};
-if(rm){draw(0);addEventListener('resize',()=>draw(0))}else requestAnimationFrame(loop);
-const cnt=e=>{const to=+e.dataset.to,s0=performance.now(),stp=n=>{const k=Math.min(1,(n-s0)/1600);e.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(stp)};requestAnimationFrame(stp)};
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);e.target.querySelectorAll('.cnt').forEach(cnt)}}),{threshold:.25});
-q('.rv,.three,.ap').forEach(e=>io.observe(e));if(rm)q('.cnt').forEach(e=>e.textContent=e.dataset.to);
-{let d='',g='';for(let x=30;x<=500;x+=10){d+=(d?'L':'M')+x+' '+(250-200*(1-Math.exp(-(x-30)/130))).toFixed(1)}
-const cv=q('#cvp')[0];cv.setAttribute('d',d);cv.setAttribute('pathLength',1);
-for(let x=34;x<=500;x+=11){const yc=250-200*(1-Math.exp(-(x-30)/130)),a=70*Math.exp(-(x-30)/110)+3,y=Math.min(258,yc+(Math.random()-.5)*2*a);g+='<circle cx="'+x+'" cy="'+y.toFixed(1)+'" r="2.6" style="transition-delay:'+((x-30)*5)+'ms"/>'}
+
+if(rm){
+draw(0);
+addEventListener('resize',()=>draw(0))
+}else requestAnimationFrame(loop);
+
+const cnt=e=>{
+const to=+e.dataset.to,s0=performance.now(),
+stp=n=>{
+const k=Math.min(1,(n-s0)/1600);
+e.textContent=Math.round(to*(1-Math.pow(1-k,3)));
+if(k<1)requestAnimationFrame(stp)
+};
+requestAnimationFrame(stp)
+};
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+if(e.isIntersecting){
+e.target.classList.add('in');
+io.unobserve(e.target);
+e.target.querySelectorAll('.cnt').forEach(cnt)
+}
+}),{threshold:.25});
+
+q('.rv,.three,.ap').forEach(e=>io.observe(e));
+
+if(rm)q('.cnt').forEach(e=>e.textContent=e.dataset.to);
+
+{
+let d='',g='';
+for(let x=30;x<=500;x+=10){
+d+=(d?'L':'M')+x+' '+(250-200*(1-Math.exp(-(x-30)/130))).toFixed(1)
+}
+
+const cv=q('#cvp')[0];
+cv.setAttribute('d',d);
+cv.setAttribute('pathLength',1);
+
+for(let x=34;x<=500;x+=11){
+const yc=250-200*(1-Math.exp(-(x-30)/130)),a=70*Math.exp(-(x-30)/110)+3,y=Math.min(258,yc+(Math.random()-.5)*2*a);
+g+='<circle cx="'+x+'" cy="'+y.toFixed(1)+'" r="2.6" style="transition-delay:'+((x-30)*5)+'ms"/>'
+}
+
 q('#dots')[0].innerHTML=g;
-const dp=q('#dp')[0];dp.innerHTML='<i></i>'.repeat(20);const a=[...dp.children];setInterval(()=>{a.forEach(e=>e.classList.remove('x'));a[Math.random()*20|0].classList.add('x')},1700)}
-const ld=q('#ld')[0],tagsOn=()=>tags.forEach(t=>t.classList.add('on'));let fin=!ld||rm;
-const go=()=>{t0=performance.now();document.documentElement.classList.remove('ld');tagsOn()};
-const finish=()=>{if(fin)return;fin=true;ld.style.opacity=0;setTimeout(()=>ld.remove(),1000);go()};
-if(!ld||rm){ld&&ld.remove();go()}else{ld.addEventListener('pointerdown',finish);addEventListener('keydown',finish);
-(async()=>{const wm=ld.querySelector('.wm'),LT=[...wm.querySelectorAll('.lt')],A=LT[1],I=LT[3],O=LT.filter((_,i)=>i!=1&&i!=3),ez='cubic-bezier(.76,0,.24,1)',so='cubic-bezier(.22,1,.36,1)',sl=ms=>new Promise(r=>setTimeout(r,ms)),ds=l=>Math.abs(LT.indexOf(l)-3);let dA=0,dI=0;
-const an=(el,kf,o)=>{const a=el.animate(kf,Object.assign({fill:'both'},o));return a.finished.then(()=>{try{a.commitStyles()}catch(e){}a.cancel()}).catch(()=>{})};
-await Promise.all([document.fonts.load('300 1em Inter'),document.fonts.load('italic 300 1em Inter')]).catch(()=>{});await document.fonts.ready;await sl(350);if(fin)return;
-await Promise.all(LT.map((l,i)=>an(l,[{opacity:0,transform:'translateY(.16em)',filter:'blur(10px)'},{opacity:1,transform:'none',filter:'blur(0px)'}],{duration:1300,delay:i*90,easing:so})));
-if(fin)return;await sl(800);if(fin)return;
-const fs=parseFloat(getComputedStyle(wm).fontSize),ls=.14*fs,gap=.09*fs,aG=A.offsetWidth-ls,iG=I.offsetWidth-ls,st0=wm.offsetWidth/2-(aG+gap+iG)/2;dA=Math.round(st0-A.offsetLeft);dI=Math.round(st0+aG+gap-I.offsetLeft);
-const jobs=O.map(l=>an(l,[{opacity:1,filter:'blur(0px)'},{opacity:0,filter:'blur(8px)'}],{duration:800,delay:(3-ds(l))*45,easing:'cubic-bezier(.4,0,.2,1)'}));
-jobs.push(an(A,[{transform:'translateX(0px)'},{transform:'translateX('+dA+'px)'}],{duration:1300,delay:500,easing:ez}),an(I,[{transform:'translateX(0px)'},{transform:'translateX('+dI+'px)'}],{duration:1300,delay:500,easing:ez}),an(wm,[{transform:'scale(1)'},{transform:'scale(1.5)'}],{duration:1300,delay:500,easing:ez}));
-[A,I].forEach(el=>jobs.push(an(el,[{textShadow:'0 0 0 rgba(255,255,255,0)'},{textShadow:'0 0 34px var(--glow)'},{textShadow:'0 0 0 rgba(255,255,255,0)'}],{duration:1500,delay:1050,easing:'ease-in-out'})));
-await Promise.all(jobs);if(fin)return;await sl(600);finish()})()}
+
+const dp=q('#dp')[0];
+dp.innerHTML='<i></i>'.repeat(20);
+const a=[...dp.children];
+
+setInterval(()=>{
+a.forEach(e=>e.classList.remove('x'));
+a[Math.random()*20|0].classList.add('x')
+},1700)
+}
+
+const ld=q('#ld')[0],tagsOn=()=>tags.forEach(t=>t.classList.add('on'));
+let fin=!ld||rm;
+
+const go=()=>{
+t0=performance.now();
+document.documentElement.classList.remove('ld');
+tagsOn()
+};
+
+const finish=()=>{
+if(fin)return;
+fin=true;
+ld.style.opacity=0;
+setTimeout(()=>ld.remove(),1000);
+go()
+};
+
+if(!ld||rm){
+ld&&ld.remove();
+go()
+}else{
+
+ld.addEventListener('pointerdown',finish);
+addEventListener('keydown',finish);
+
+(async()=>{
+const wm=ld.querySelector('.wm'),
+LT=[...wm.querySelectorAll('.lt')],
+A=LT[1],
+I=LT[3],
+O=LT.filter((_,i)=>i!=1&&i!=3),
+ez='cubic-bezier(.76,0,.24,1)',
+so='cubic-bezier(.22,1,.36,1)',
+sl=ms=>new Promise(r=>setTimeout(r,ms)),
+ds=l=>Math.abs(LT.indexOf(l)-3);
+
+let dA=0,dI=0;
+
+const an=(el,kf,o)=>{
+const a=el.animate(kf,Object.assign({fill:'both'},o));
+return a.finished.then(()=>{
+try{a.commitStyles()}catch(e){}
+a.cancel()
+}).catch(()=>{})
+};
+
+await Promise.all([document.fonts.load('300 1em Inter'),document.fonts.load('italic 300 1em Inter')]).catch(()=>{});
+await document.fonts.ready;
+await sl(350);
+if(fin)return;
+
+await Promise.all(LT.map((l,i)=>an(l,[
+{opacity:0,transform:'translateY(.16em)',filter:'blur(10px)'},
+{opacity:1,transform:'none',filter:'blur(0px)'}
+],{duration:1300,delay:i*90,easing:so})));
+
+if(fin)return;
+await sl(800);
+if(fin)return;
+
+const fs=parseFloat(getComputedStyle(wm).fontSize),
+ls=.14*fs,
+gap=.09*fs,
+aG=A.offsetWidth-ls,
+iG=I.offsetWidth-ls,
+st0=wm.offsetWidth/2-(aG+gap+iG)/2;
+
+dA=Math.round(st0-A.offsetLeft);
+dI=Math.round(st0+aG+gap-I.offsetLeft);
+
+const jobs=O.map(l=>an(l,[
+{opacity:1,filter:'blur(0px)'},
+{opacity:0,filter:'blur(8px)'}
+],{duration:800,delay:(3-ds(l))*45,easing:'cubic-bezier(.4,0,.24,1)'}));
+
+jobs.push(
+an(A,[{transform:'translateX(0px)'},{transform:'translateX('+dA+'px)'}],{duration:1300,delay:500,easing:ez}),
+an(I,[{transform:'translateX(0px)'},{transform:'translateX('+dI+'px)'}],{duration:1300,delay:500,easing:ez}),
+an(wm,[{transform:'scale(1)'},{transform:'scale(1.5)'}],{duration:1300,delay:500,easing:ez})
+);
+
+[A,I].forEach(el=>jobs.push(an(el,[
+{textShadow:'0 0 0 rgba(255,255,255,0)'},
+{textShadow:'0 0 34px var(--glow)'}
+],{duration:1500,delay:1050,easing:'ease-in-out'})));
+
+await Promise.all(jobs);
+if(fin)return;
+await sl(600);
+finish()
+})()
+}
+
 const V=q('[data-v]'),NA=q('.nav nav a');
-const show=()=>{const h=location.hash.slice(1),k=V.some(v=>v.dataset.v==h)?h:'home';V.forEach(v=>v.hidden=v.dataset.v!=k);NA.forEach(a=>a.classList.toggle('act',a.getAttribute('href')=='#'+k));scrollTo(0,0);rs();if(rm)draw(0);f()};
-addEventListener('hashchange',show);show();
-const WZ=q('#wz')[0],OP=[['Household','Chores and daily tasks at home'],['Business','Operations, retail, hospitality and logistics'],['Partner','Collaborate, integrate or distribute'],['Investor','Back what we’re building']],
-TP={Household:['Tidying and organizing','Laundry and folding','Dishes and kitchen help','Fetching and carrying','Something else'],Business:['Restocking and shelving','Staging and moving materials','Facility upkeep','Repetitive handling','Something else'],Partner:['Technology partnership','Distribution or resale','Research collaboration','Something else'],Investor:['Company overview','Roadmap','Investment opportunities','Something else']};
-const FD={who:'',tp:[],note:'',name:'',email:'',org:''};let stp=0,dir=1;
+
+const show=()=>{
+const h=location.hash.slice(1),k=V.some(v=>v.dataset.v==h)?h:'home';
+V.forEach(v=>v.hidden=v.dataset.v!=k);
+NA.forEach(a=>a.classList.toggle('act',a.getAttribute('href')=='#'+k));
+scrollTo(0,0);
+rs();
+if(rm)draw(0);
+f()
+};
+
+addEventListener('hashchange',show);
+show();
+
+const WZ=q('#wz')[0],
+
+OP=[
+['Household','Chores and daily tasks at home'],
+['Business','Operations, retail, hospitality and logistics'],
+['Partner','Collaborate, integrate or distribute'],
+['Investor','Back what we’re building']
+],
+
+TP={
+Household:['Tidying and organizing','Laundry and folding','Dishes and kitchen help','Fetching and carrying','Something else'],
+Business:['Restocking and shelving','Staging and moving materials','Facility upkeep','Repetitive handling','Something else'],
+Partner:['Technology partnership','Distribution or resale','Research collaboration','Something else'],
+Investor:['Company overview','Roadmap','Investment opportunities','Something else']
+};
+
+const FD={who:'',tp:[],note:'',name:'',email:'',org:''};
+let stp=0,dir=1;
+
 const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
 const msg=()=>'Hello Valinir,\n\nI’m reaching out as: '+FD.who+'.\n'+(FD.tp.length?'Topics: '+FD.tp.join(', ')+'.\n':'')+(FD.note?'\n'+FD.note+'\n':'')+'\n'+FD.name+'\n'+FD.email+(FD.org?'\n'+FD.org:'');
+
 const mail=()=>'mailto:hello@valinir.com?subject='+encodeURIComponent('Early access request: '+FD.who)+'&body='+encodeURIComponent(msg());
+
 const bar=n=>'<div class="pb">'+[0,1,2].map(i=>'<i'+(i<=n?' class="on"':'')+'></i>').join('')+'</div>';
+
 const nv=l=>'<div class="nv"><button type="button" class="bk" data-go="back">Back</button><button type="button" class="btn" style="border:0;cursor:pointer" data-go="'+l[0]+'">'+l[1]+'</button></div>';
-const paint=()=>{let h='';
-if(stp==0)h=bar(0)+'<div class="st"><h3>Who are we talking to?</h3><p class="sb">Choose the one that fits best.</p><div class="op">'+OP.map(o=>'<button type="button" data-w="'+o[0]+'"'+(FD.who==o[0]?' class="on"':'')+'><b>'+o[0]+'</b><span>'+o[1]+'</span></button>').join('')+'</div></div>';
-else if(stp==1)h=bar(1)+'<div class="st"><h3>What would you like to talk about?</h3><p class="sb">Select any that apply.</p><div class="ch">'+TP[FD.who].map(t=>'<button type="button" data-t="'+t+'"'+(FD.tp.includes(t)?' class="on"':'')+'>'+t+'</button>').join('')+'</div><label>Anything else we should know?<textarea name="note" placeholder="Optional">'+esc(FD.note)+'</textarea></label>'+nv(['next','Continue'])+'</div>';
-else if(stp==2)h=bar(2)+'<div class="st"><h3>How can we reach you?</h3><p class="sb">We’ll reply to this email address.</p><label>Name<input name="name" autocomplete="name" value="'+esc(FD.name)+'"></label><label>Email<input name="email" type="email" autocomplete="email" value="'+esc(FD.email)+'"></label>'+(FD.who=='Household'?'':'<label>Company or organization<input name="org" autocomplete="organization" value="'+esc(FD.org)+'"></label>')+'<p class="er" role="alert"></p>'+nv(['send','Send request'])+'</div>';
-else h='<div class="st"><svg class="ok" viewBox="0 0 64 64" aria-hidden="true"><circle pathLength="1" cx="32" cy="32" r="29"/><path pathLength="1" d="M19 33l9 9 17-19"/></svg><h3>Your request is ready.</h3><p class="sb">Your email app should open with the message below. If it doesn’t, copy it and send it to hello@valinir.com.</p><textarea id="ms" readonly>'+esc(msg())+'</textarea><div class="acts" style="margin-top:20px"><a class="btn" href="'+mail()+'">Open in email app</a><button type="button" class="btn" style="border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer" data-go="copy">Copy message</button></div><p style="margin:22px 0 0"><button type="button" class="bk" data-go="reset">Start over</button></p></div>';
-WZ.innerHTML=h;const e=WZ.querySelector('.st');if(e&&dir<0)e.classList.add('rv2');const t=WZ.querySelector('h3');if(t){t.tabIndex=-1;t.focus({preventScroll:true})}};
-WZ.onclick=e=>{const b=e.target.closest('[data-w],[data-t],[data-go]');if(!b)return;const d=b.dataset;
-if(d.w){if(FD.who!=d.w){FD.who=d.w;FD.tp=[]}b.classList.add('on');setTimeout(()=>{dir=1;stp=1;paint()},260)}
-else if(d.t){const i=FD.tp.indexOf(d.t);i<0?FD.tp.push(d.t):FD.tp.splice(i,1);b.classList.toggle('on')}
-else if(d.go=='next'){dir=1;stp=2;paint()}
-else if(d.go=='back'){dir=-1;stp--;paint()}
-else if(d.go=='send'){const er=WZ.querySelector('.er');if(!FD.name.trim()){er.textContent='Please add your name.';return}if(!/^\S+@\S+\.\S+$/.test(FD.email)){er.textContent='Please enter a valid email address.';return}dir=1;stp=3;paint();location.href=mail()}
-else if(d.go=='copy'){const ta=q('#ms')[0];ta.select();(navigator.clipboard?navigator.clipboard.writeText(ta.value):Promise.reject()).catch(()=>{try{document.execCommand('copy')}catch(x){}});b.textContent='Copied'}
-else if(d.go=='reset'){Object.assign(FD,{who:'',tp:[],note:'',name:'',email:'',org:''});stp=0;dir=-1;paint()}};
-WZ.oninput=e=>{if(e.target.name)FD[e.target.name]=e.target.value};paint();
+
+const paint=()=>{
+let h='';
+
+if(stp==0)
+h=bar(0)+'<div class="st"><h3>Who are we talking to?</h3><p class="sb">Choose the one that fits best.</p><div class="op">'+OP.map(o=>'<button type="button" data-w="'+o[0]+'"'+(FD.who==o[0]?' class="on"':'')+'><b>'+o[0]+'</b><span>'+o[1]+'</span></button>').join('')+'</div></div>';
+
+else if(stp==1)
+h=bar(1)+'<div class="st"><h3>What would you like to talk about?</h3><p class="sb">Select any that apply.</p><div class="ch">'+TP[FD.who].map(t=>'<button type="button" data-t="'+t+'"'+(FD.tp.includes(t)?' class="on"':'')+'>'+t+'</button>').join('')+'</div><label>Anything else we should know?<textarea name="note" placeholder="Optional">'+esc(FD.note)+'</textarea></label>'+nv(['next','Continue'])+'</div>';
+
+else if(stp==2)
+h=bar(2)+'<div class="st"><h3>How can we reach you?</h3><p class="sb">We’ll reply to this email address.</p><label>Name<input name="name" autocomplete="name" value="'+esc(FD.name)+'"></label><label>Email<input name="email" type="email" autocomplete="email" value="'+esc(FD.email)+'"></label>'+(FD.who=='Household'?'':'<label>Company or organization<input name="org" autocomplete="organization" value="'+esc(FD.org)+'"></label>')+'<p class="er" role="alert"></p>'+nv(['send','Send request'])+'</div>';
+
+else
+h='<div class="st"><svg class="ok" viewBox="0 0 64 64" aria-hidden="true"><circle pathLength="1" cx="32" cy="32" r="29"/><path pathLength="1" d="M19 33l9 9 17-19"/></svg><h3>Your request is ready.</h3><p class="sb">Your email app should open with the message below. If it doesn’t, copy it and send it to hello@valinir.com.</p><textarea id="ms" readonly>'+esc(msg())+'</textarea><div class="acts" style="margin-top:20px"><a class="btn" href="'+mail()+'">Open in email app</a><button type="button" class="btn" style="border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer" data-go="copy">Copy message</button></div><p style="margin:22px 0 0"><button type="button" class="bk" data-go="reset">Start over</button></p></div>';
+
+WZ.innerHTML=h;
+const e=WZ.querySelector('.st');
+if(e&&dir<0)e.classList.add('rv2');
+const t=WZ.querySelector('h3');
+if(t){t.tabIndex=-1;t.focus({preventScroll:true})}
+};
+
+WZ.onclick=e=>{
+const b=e.target.closest('[data-w],[data-t],[data-go]');
+if(!b)return;
+const d=b.dataset;
+
+if(d.w){
+if(FD.who!=d.w){
+FD.who=d.w;
+FD.tp=[]
+}
+b.classList.add('on');
+setTimeout(()=>{dir=1;stp=1;paint()},260)
+}
+
+else if(d.t){
+const i=FD.tp.indexOf(d.t);
+i<0?FD.tp.push(d.t):FD.tp.splice(i,1);
+b.classList.toggle('on')
+}
+
+else if(d.go=='next'){
+dir=1;
+stp=2;
+paint()
+}
+
+else if(d.go=='back'){
+dir=-1;
+stp--;
+paint()
+}
+
+else if(d.go=='send'){
+const er=WZ.querySelector('.er');
+if(!FD.name.trim()){
+er.textContent='Please add your name.';
+return
+}
+if(!/^\S+@\S+\.\S+$/.test(FD.email)){
+er.textContent='Please enter a valid email address.';
+return
+}
+dir=1;
+stp=3;
+paint();
+location.href=mail()
+}
+
+else if(d.go=='copy'){
+const ta=q('#ms')[0];
+ta.select();
+(navigator.clipboard?navigator.clipboard.writeText(ta.value):Promise.reject()).catch(()=>{
+try{document.execCommand('copy')}catch(x){}
+});
+b.textContent='Copied'
+}
+
+else if(d.go=='reset'){
+Object.assign(FD,{who:'',tp:[],note:'',name:'',email:'',org:''});
+stp=0;
+dir=-1;
+paint()
+}
+};
+
+WZ.oninput=e=>{
+if(e.target.name)FD[e.target.name]=e.target.value
+};
+
+paint();
+
 })();
-</script></body></html>
+</script>
+
+</body>
+</html>
